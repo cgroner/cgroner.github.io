@@ -1,0 +1,176 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Privacy Policy - PageKeep" description="Privacy Policy for PageKeep">
+	<section class="privacy">
+		<div class="container">
+			<h1>PageKeep Privacy Policy</h1>
+			<p class="updated">Last Updated: January 15, 2025</p>
+
+			<div class="content">
+				<section>
+					<h2>What We Collect</h2>
+					<p>PageKeep is designed with privacy in mind. We do not collect, store, or have access to any of your personal information or data.</p>
+					<ul>
+						<li>No personal information is collected</li>
+						<li>No analytics or tracking</li>
+						<li>No advertising or third-party services</li>
+						<li>Your data stays in your control (on your device and your iCloud account)</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>iCloud Sync</h2>
+					<p>PageKeep uses iCloud to automatically sync your logbooks and entries across all your devices signed into the same Apple ID.</p>
+					<ul>
+						<li>Your data is stored in your personal iCloud account</li>
+						<li>We do not have access to your data</li>
+						<li>Sync requires an active iCloud account and internet connection</li>
+						<li>You can manage iCloud settings in your device Settings app</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Photo Access</h2>
+					<p>PageKeep may request access to your camera and photo library to allow you to add photos to your logbook entries.</p>
+					<ul>
+						<li>Photos are only accessed when you choose to add them to an entry</li>
+						<li>Photos are stored locally on your device and in your iCloud account</li>
+						<li>We do not upload photos to our servers or share them with third parties</li>
+						<li>You can manage photo permissions in your device Settings</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Subscriptions and Payments</h2>
+					<p>PageKeep offers optional subscriptions for premium features. All payments are processed by Apple through the App Store.</p>
+					<ul>
+						<li>Payment information is handled entirely by Apple</li>
+						<li>We do not collect or have access to your payment information</li>
+						<li>Subscriptions are managed through your Apple ID settings</li>
+						<li>You can cancel your subscription at any time through the App Store</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Data Retention and Deletion</h2>
+					<p>You have full control over your data at any time.</p>
+					<ul>
+						<li>Your data is stored as long as it remains on your device or in your iCloud account</li>
+						<li>You can export all your data at any time through the app's Settings</li>
+						<li>Deleting the app removes local data, but iCloud data persists in your iCloud account</li>
+						<li>To permanently delete all data, use "Delete All Data" in Settings or remove the data from your iCloud account</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Third-Party Services</h2>
+					<p>PageKeep uses Apple's iCloud service for data synchronization. No other third-party services are used. Please refer to <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a> for information about how iCloud handles your data.</p>
+				</section>
+
+				<section>
+					<h2>Updates to This Policy</h2>
+					<p>We may update this privacy policy from time to time. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+				</section>
+
+				<section>
+					<h2>Contact</h2>
+					<p>If you have questions or concerns about this privacy policy, please contact us at <a href="mailto:support@gp88.dev">support@gp88.dev</a> or visit our <a href="/contact">contact page</a>.</p>
+				</section>
+			</div>
+		</div>
+	</section>
+</Layout>
+
+<style>
+	.privacy {
+		padding: var(--spacing-2xl) 0;
+		min-height: 70vh;
+	}
+
+	.privacy .container {
+		max-width: 800px;
+	}
+
+	.privacy h1 {
+		margin-bottom: var(--spacing-xs);
+		font-weight: 400;
+	}
+
+	.updated {
+		color: var(--color-text-secondary);
+		font-size: 0.875rem;
+		margin-top: var(--spacing-l);
+		margin-bottom: var(--spacing-l);
+		padding: var(--spacing-sm) var(--spacing-sm);
+		background: var(--color-bg-elevated);
+		border: 1px solid var(--color-border);
+		border-radius: 4px;
+		display: inline-block;
+	}
+
+	.content {
+		display: flex;
+		flex-direction: column;
+		gap: var(--spacing-xl);
+		margin-top: var(--spacing-lg);
+	}
+
+	.content section {
+		padding-bottom: var(--spacing-lg);
+		border-bottom: 1px solid var(--color-border);
+	}
+
+	.content section:last-child {
+		border-bottom: none;
+		padding-bottom: 0;
+	}
+
+	.content h2 {
+		font-size: 1.5rem;
+		margin-bottom: var(--spacing-md);
+		font-weight: 400;
+		color: var(--color-text);
+	}
+
+	.content p {
+		color: var(--color-text-secondary);
+		line-height: 1.7;
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.content p:last-child {
+		margin-bottom: 0;
+	}
+
+	.content ul {
+		margin: var(--spacing-sm) 0;
+		padding-left: var(--spacing-lg);
+		color: var(--color-text-secondary);
+	}
+
+	.content li {
+		margin-bottom: 0.5rem;
+		line-height: 1.7;
+	}
+
+	.content a {
+		color: var(--color-accent);
+		font-weight: 400;
+	}
+
+	.content a:hover {
+		color: var(--color-accent-hover);
+	}
+
+	@media (max-width: 767px) {
+		.privacy {
+			padding: var(--spacing-xl) 0;
+		}
+
+		.content h2 {
+			font-size: 1.25rem;
+		}
+	}
+</style>
