@@ -1,0 +1,8 @@
+# Build output from Astro
+dist/
+
+# Astro cache
+.astro/
+
+# macOS
+.DS_Store
